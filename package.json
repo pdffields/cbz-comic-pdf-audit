@@ -1,0 +1,24 @@
+{
+  "name": "cbz-comic-pdf-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit CBZ comic book archives for page order, image formats, aspect ratios, hidden macOS junk files, and ComicInfo.xml metadata before compiling to PDF locally.",
+  "type": "module",
+  "bin": {
+    "cbz-comic-pdf-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "cbz",
+    "comic",
+    "manga",
+    "cbz-to-pdf",
+    "comicinfo",
+    "pdf",
+    "cli",
+    "offline"
+  ],
+  "homepage": "https://www.pdffields.com/cbz-to-pdf",
+  "license": "MIT"
+}
